@@ -1,0 +1,7 @@
+src/test/java/com/library/model/BorrowRecordTest.java
+src/test/java/com/library/model/BookTest.java
+src/test/java/com/library/model/MemberTest.java
+src/test/java/com/library/repository/BookRepositoryTest.java
+src/test/java/com/library/service/LibraryManagerIntegrationTest.java
+src/test/java/com/library/service/BorrowServiceTest.java
+src/test/java/com/library/service/BookServiceTest.java
